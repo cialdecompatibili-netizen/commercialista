@@ -3,7 +3,7 @@
     "id": "chi",
     "nome": "Chi siamo",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Chi siamo</p><h2 class=\"gc-h2\">Il fisco delle partite IVA, spiegato bene.</h2><p class=\"gc-lead\">Fisco Perfetto nasce per chi lavora in proprio e non vuole perdere tempo tra moduli, scadenze e sigle. Mettiamo insieme consulenza fiscale e strumenti digitali per seguire apertura, fatture, tasse e contributi della tua attività.</p><p>Il nostro obiettivo è semplice: farti sapere sempre quanto devi pagare, quando e perché, senza dover diventare un esperto di fisco.</p></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Chi siamo</p><h2 class=\"gc-h2\">Il fisco delle partite IVA, spiegato bene.</h2><p class=\"gc-lead\">Commercialista nasce per chi lavora in proprio e non vuole perdere tempo tra moduli, scadenze e sigle. Mettiamo insieme consulenza fiscale e strumenti digitali per seguire apertura, fatture, tasse e contributi della tua attività.</p><p>Il nostro obiettivo è semplice: farti sapere sempre quanto devi pagare, quando e perché, senza dover diventare un esperto di fisco.</p></div></section></div>"
   },
   {
     "id": "principi",

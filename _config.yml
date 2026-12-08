@@ -1,3 +1,4 @@
+title: "Commercialista"
 # =====================================================================================
 # _config.yml  -  UNICO PUNTO DA CAMBIARE PER CLONARE IL TEMPLATE SU UN NUOVO SITO
 # (mistraltemplate1, vedi CLAUDE.md e PROGETTO_TEMPLATE.md)
@@ -26,16 +27,16 @@ languages: [it, en]
 # NOME SITO (menu in alto, footer, SEO): AUTOMATICO, calcolato da _includes/site-name.html.
 #   dominio personalizzato (CNAME su GitHub Pages) > nome del repo. Qui NON si scrive.
 # ECCEZIONE: masthead_title = nome mostrato in alto a sinistra (una riga). Se lo togli torna il nome automatico (nome del repo).
-masthead_title: "Fisco Perfetto"
+masthead_title: "Commercialista"
 # description: testo SEO di default (meta description).
 # "brand" non e' piu' letto da nessuno: lasciato vuoto solo per compatibilita' con vecchi cloni/admin.
-brand: "Fisco Perfetto"
+brand: "Commercialista"
 related_posts: 3
 # per_page = elementi per pagina in TUTTE le liste (admin e sito: blog, negozio, pagina categoria). Si cambia da admin > Impostazioni.
 # Il sito impagina con assets/js/paginazione.js (attributo data-per). Valori dell'admin: 10, 20, 50, 100, 200, 500.
 per_page: 20
 email: "info@studiocommercialista.it"
-description: "Fisco Perfetto: commercialista online per freelance e partite IVA. Apertura, fatture, tasse e contributi spiegati bene, con prima consulenza gratuita."
+description: "Commercialista: commercialista online per freelance e partite IVA. Apertura, fatture, tasse e contributi spiegati bene, con prima consulenza gratuita."
 og_image: "/assets/images/og-default.jpg"
 
 # --- TEMA (Minimal Mistakes, caricato da remoto) ----------------------------------------
@@ -45,7 +46,7 @@ search: true
 
 # SEO globale
 author:
-  name: "Fisco Perfetto"
+  name: "Commercialista"
   avatar: "/assets/images/favicon-512.png"
   bio: "Prima consulenza fiscale gratuita per la tua partita IVA. Scrivici su WhatsApp o <a class='sb-modulo' href='#'>compila il modulo</a>."
   # LINK BARRA DESTRA (articoli e servizi): url "#" = da mettere. WhatsApp: quando c'e' il numero usare https://wa.me/39XXXXXXXXXX?text=Buongiorno%2C%20vorrei%20un%20primo%20contatto

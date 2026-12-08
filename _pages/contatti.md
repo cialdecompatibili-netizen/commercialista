@@ -3,7 +3,7 @@ ref: contatti
 layout: single
 title: "Contatti"
 permalink: /contatti/
-description: "Parla con un consulente fiscale di Fisco Perfetto: prima consulenza gratuita per la tua partita IVA. Scrivici su WhatsApp, via email o compila il modulo."
+description: "Parla con un consulente fiscale di Commercialista: prima consulenza gratuita per la tua partita IVA. Scrivici su WhatsApp, via email o compila il modulo."
 ---
 
 {%- comment -%}
